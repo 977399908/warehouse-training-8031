@@ -2,6 +2,8 @@
 
 本目录仅包含培训教材，所有演示记录均为虚构示例。Tidak memuat data pelanggan atau transaksi yang sebenarnya.
 
+[**打开统一培训中心 / Buka pusat pelatihan**](https://977399908.github.io/warehouse-training-8031/) — 选择语言自动切换视频和文字教材 / Pilih bahasa untuk mengganti video dan materi.
+
 ## Bahasa Indonesia
 
 1. [**Video tutorial — 4 menit 23 detik**](Tutorial_8031_Pengelolaan_Suku_Cadang_Bahasa_Indonesia.mp4) — panduan penggunaan dengan narasi dan teks Bahasa Indonesia.
@@ -9,6 +11,7 @@
 
 ## 中文
 
+- [**中文视频教程（4分23秒）**](Tutorial_8031_Chinese.mp4) — 中文独立配音和中文字幕，与印尼语视频章节时间一致。
 - [**中文培训教材（PDF）**](8031_Chinese_Training_Manual.pdf) — 七页操作指南与练习示例。
 
 ## 使用提醒 | Catatan
